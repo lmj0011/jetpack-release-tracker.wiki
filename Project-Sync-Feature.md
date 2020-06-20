@@ -69,5 +69,5 @@ org.jetbrains.kotlinx:kotlinx-coroutines-core:1.3.0
 That's it, you should now check the file into version control and/or host it publicly to allow tracking it
 in Jetpack Release Tracker
 
-<img src="https://user-images.githubusercontent.com/9396189/85210844-0a78fc00-b309-11ea-9da0-53ecfc6ff63e.png" height="500"> ------ <img src="https://user-images.githubusercontent.com/9396189/85210843-0a78fc00-b309-11ea-9253-405150f41702.png" height="500"> ------ <img src="https://user-images.githubusercontent.com/9396189/85210842-0947cf00-b309-11ea-897e-bc9383c37e06.png" height="500">
+<img src="https://user-images.githubusercontent.com/9396189/85210844-0a78fc00-b309-11ea-9da0-53ecfc6ff63e.png" height="500"> <img src="https://user-images.githubusercontent.com/9396189/85210843-0a78fc00-b309-11ea-9253-405150f41702.png" height="500"> <img src="https://user-images.githubusercontent.com/9396189/85210842-0947cf00-b309-11ea-897e-bc9383c37e06.png" height="500">
 
