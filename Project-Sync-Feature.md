@@ -1,6 +1,6 @@
 # <img src="https://raw.githubusercontent.com/lmj0011/jetpack-release-tracker/master/.github/readme-images/icon-round.png" width="48"> Jetpack Release Tracker - Project Sync
 
-Project Sync gives you the ability to track the androidx.* libraries versions used in your Android projects.
+Project Sync gives you the ability to track the versions of the androidx.* libraries used in your Android projects.
 
 - know when a newer library version is available
 - for each of your projects, decide whether to track stable or pre-release versions
